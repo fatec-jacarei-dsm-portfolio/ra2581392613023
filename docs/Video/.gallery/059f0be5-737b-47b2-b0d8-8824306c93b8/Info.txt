@@ -1,3 +1,0 @@
-Database Name: Local Database
-User Name: guest
-Project Name: Untitled Project 2026-11-28_002825
