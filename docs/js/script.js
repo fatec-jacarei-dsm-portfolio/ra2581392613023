@@ -72,24 +72,36 @@ const translations = {
     p1_tech: 'JavaScript,Node.js,PostgreSQL',
     p1_sem: '1DSM - 1º Semestre 2026',
     p1_contribution: [
-    'Desenvolvimento das telas Home, Resultado e Certificado com HTML, CSS e JavaScript;',
-    'Implementação de interações e feedbacks conforme o desempenho no questionário;',
-    'Participação no planejamento das Sprints e Poker Planning da equipe;',
-    'Colaboração no uso de Git e GitHub, branches e organização do projeto.'
+      'Desenvolvimento das telas Home, Resultado e Certificado com HTML, CSS e JavaScript;',
+      'Implementação de interações e feedbacks conforme o desempenho no questionário;',
+      'Participação no planejamento das Sprints e Poker Planning da equipe;',
+      'Colaboração no uso de Git e GitHub, branches e organização do projeto.'
+    ],
+    p1_1_title: 'Greener',
+    p1_1_desc: 'Plataforma web que monitora consumo energético e emissões de CO₂e de aplicações, ajudando empresas a reduzir seu impacto ambiental.',
+    p1_1_tech: 'TypeScript,Node.js,PostgreSQL,React',
+    p1_1_sem: '2DSM - 2º Semestre 2026',
+    p1_1_contribution: [
+      'Desenvolvimento do protótipo das telas Ranking e 404;',
+      'Implementação do modelo lógico do banco de dados;',
+      'Desenvolvimento dos endpoints e seus testes',
+      'Criação da documentação dos endpoints e da pasta database',
+      'Refatoração dos endpoints para aceitar injenção de dependência',
+      'Resolução de bugs simples'
     ],
     p2_title: 'Em Construção',
     p2_desc: 'Em breve',
     p2_tech: '-',
     p2_sem: '-',
     p2_contribution: [
-    'Projeto em desenvolvimento. Em breve mais detalhes sobre minha contribuição.'
+      'Projeto em desenvolvimento. Em breve mais detalhes sobre minha contribuição.'
     ],
     p3_title: 'Em construção',
     p3_desc: 'Em breve',
     p3_tech: '-',
     p3_sem: '-',
     p3_contribution: [
-    'Projeto em desenvolvimento. Em breve mais detalhes sobre minha contribuição.'
+      'Projeto em desenvolvimento. Em breve mais detalhes sobre minha contribuição.'
     ],
     proj_contribution_label: 'Minha contribuição',
     proj_see_more: 'Ver contribuição ↓',
@@ -168,24 +180,35 @@ const translations = {
     p1_tech: 'JavaScript,Node.js,PostgreSQL',
     p1_sem: '1DSM - 1st Semester 2026',
     p1_contribution: [
-    'Development of the Home, Result, and Certificate screens using HTML, CSS, and JavaScript;',
-    'Implementation of interactions and feedback based on questionnaire performance;',
-    'Participation in Sprint planning and team Planning Poker;',
-    'Collaboration using Git and GitHub, branches, and project organization.'
+      'Development of the Home, Result, and Certificate screens using HTML, CSS, and JavaScript;',
+      'Implementation of interactions and feedback based on questionnaire performance;',
+      'Participation in Sprint planning and team Planning Poker;',
+      'Collaboration using Git and GitHub, branches, and project organization.'
+    ],
+    p1_1_title: 'Greener',
+    p1_1_desc: 'Web platform that monitors energy consumption and CO₂e emissions of applications, helping companies reduce their environmental impact.', p1_1_tech: 'TypeScript,Node.js,PostgreSQL,React',
+    p1_1_sem: '2DSM - 2nd Semester 2026',
+    p1_1_contribution: [
+      'Development of the Ranking and 404 screen prototypes;',
+      'Implementation of the logical database model;',
+      'Development of endpoints and their tests;',
+      'Creation of endpoint documentation and the database folder;',
+      'Refactoring of endpoints to accept dependency injection;',
+      'Resolution of simple bugs.'
     ],
     p2_title: 'Under construction',
     p2_desc: 'Coming soon',
     p2_tech: '-',
     p2_sem: '-',
     p2_contribution: [
-    'Project under development. More details about my contribution coming soon.'
+      'Project under development. More details about my contribution coming soon.'
     ],
     p3_title: 'Under construction',
     p3_desc: 'Coming soon',
     p3_tech: '-',
     p3_sem: '-',
     p3_contribution: [
-    'Project under development. More details about my contribution coming soon.'
+      'Project under development. More details about my contribution coming soon.'
     ],
     proj_contribution_label: 'My contribution',
     proj_see_more: 'See contribution ↓',
@@ -264,24 +287,36 @@ const translations = {
     p1_tech: 'JavaScript,Node.js,PostgreSQL',
     p1_sem: '1DSM - 1º Semestre 2026',
     p1_contribution: [
-    'Desarrollo de las pantallas de Inicio, Resultado y Certificado con HTML, CSS y JavaScript;',
-    'Implementación de interacciones y feedback según el desempeño en el cuestionario;',
-    'Participación en la planificación de los Sprints y Planning Poker del equipo;',
-    'Colaboración en el uso de Git y GitHub, ramas (branches) y organización del proyecto.'
+      'Desarrollo de las pantallas de Inicio, Resultado y Certificado con HTML, CSS y JavaScript;',
+      'Implementación de interacciones y feedback según el desempeño en el cuestionario;',
+      'Participación en la planificación de los Sprints y Planning Poker del equipo;',
+      'Colaboración en el uso de Git y GitHub, ramas (branches) y organización del proyecto.'
+    ],
+    p1_1_title: 'Greener',
+    p1_1_desc: 'Plataforma web que monitorea el consumo energético y las emisiones de CO₂e de aplicaciones, ayudando a las empresas a reducir su impacto ambiental.',
+    p1_1_tech: 'TypeScript,Node.js,PostgreSQL,React',
+    p1_1_sem: '2DSM - 2º Semestre 2026',
+    p1_1_contribution: [
+      'Desarrollo del prototipo de las pantallas Ranking y 404;',
+      'Implementación del modelo lógico de la base de datos;',
+      'Desarrollo de los endpoints y sus pruebas;',
+      'Creación de la documentación de los endpoints y de la carpeta database;',
+      'Refactorización de los endpoints para aceptar inyección de dependencias;',
+      'Resolución de bugs simples.'
     ],
     p2_title: 'En construcción',
     p2_desc: 'Próximamente',
     p2_tech: '-',
     p2_sem: '-',
     p2_contribution: [
-    'Proyecto en desarrollo. Pronto más detalles sobre mi contribución.'
+      'Proyecto en desarrollo. Pronto más detalles sobre mi contribución.'
     ],
     p3_title: 'En construcción',
     p3_desc: 'Próximamente',
     p3_tech: '-',
     p3_sem: '-',
     p3_contribution: [
-    'Proyecto en desarrollo. Pronto más detalles sobre mi contribución.'
+      'Proyecto en desarrollo. Pronto más detalles sobre mi contribución.'
     ],
     proj_contribution_label: 'Mi contribución',
     proj_see_more: 'Ver contribución ↓',
@@ -296,9 +331,10 @@ const langFlags = {
 };
 
 const projectsData = [
-  { id:1, category:'academic', key:'p1', link:'https://github.com/TechFellasAbp/sprint-master', image: './img/scrum-master-logo-square.png'},
-  { id:2, category:'personal', key:'p2', link:'#', image: './img/construcao.svg' },
-  { id:3, category:'professional', key:'p3', link:'#', image: './img/construcao.svg' },
+  { id: 1, category: 'academic', key: 'p1', link: 'https://github.com/TechFellasAbp/sprint-master', image: './img/scrum-master-logo-square.png' },
+  { id: 1.1, category: 'academic', key: 'p1_1', link: 'https://github.com/atmosabp/greener', image: './img/logo-greener.png' },
+  { id: 2, category: 'personal', key: 'p2', link: '#', image: './img/construcao.svg' },
+  { id: 3, category: 'professional', key: 'p3', link: '#', image: './img/construcao.svg' },
 ];
 
 const categoryLabels = {
@@ -320,17 +356,17 @@ function applyTranslations() {
     const val = t(key);
     el.innerHTML = val;
   });
-  
+
   // Atualiza o botão do dropdown
   document.getElementById('langFlag').textContent = langFlags[currentLang];
   document.getElementById('langLabel').textContent = currentLang.toUpperCase();
   document.documentElement.setAttribute('lang', currentLang === 'pt' ? 'pt-BR' : currentLang === 'es' ? 'es' : 'en');
-  
+
   // Atualiza estado ativo no menu
   document.querySelectorAll('.lang-option').forEach(opt => {
     opt.classList.toggle('active', opt.dataset.lang === currentLang);
   });
-  
+
   renderCards();
   updateFilterLabels();
 }
@@ -349,15 +385,23 @@ function renderCards() {
   const filtered = currentFilter === 'all'
     ? projectsData
     : projectsData.filter(p => p.category === currentFilter);
-  
+
   const container = document.getElementById('cardsView');
   container.innerHTML = filtered.map(project => {
     const catLabel = categoryLabels[currentLang][project.category];
     const contributionItems = t(project.key + '_contribution');
-    const contributionList = Array.isArray(contributionItems) 
+    const contributionList = Array.isArray(contributionItems)
       ? contributionItems.map(item => `<li>${item}</li>`).join('')
       : `<li>${contributionItems}</li>`;
-    
+    const techStr = t(project.key + '_tech');
+    const techBlock = (techStr && techStr !== '-')
+      ? `<div class="project-card-tech">${techStr.split(',').map(tech => `<span class="tech-pill">${tech.trim()}</span>`).join('')}</div>`
+      : '';
+
+    const semStr = t(project.key + '_sem');
+    const semBlock = (semStr && semStr !== '-')
+      ? `<span>${t('proj_semester')}: ${semStr}</span>`
+      : `<span>${t('proj_semester')}: —</span>`;
     return `
       <article class="project-card">
         <div class="project-card-header ${project.category}">
@@ -370,18 +414,20 @@ function renderCards() {
         <div class="project-card-body">
           <p class="project-card-desc">${t(project.key + '_desc')}</p>
           <div class="project-card-contribution" data-expanded="false">
-            <h4 class="contribution-label">${t('proj_contribution_label')}</h4>
-            <ul class="contribution-list">
-              ${contributionList}
-            </ul>
+            <div class="contribution-inner">
+              <div class="contribution-scroll">
+                <h4 class="contribution-label">${t('proj_contribution_label')}</h4>
+                <ul class="contribution-list">
+                  ${contributionList}
+                </ul>
+              </div>
+            </div>
           </div>
-          <div class="project-card-tech">
-            ${t(project.key + '_tech').split(',').map(tech => `<span class="tech-pill">${tech.trim()}</span>`).join('')}
-          </div>
+          ${techBlock}
           <div class="project-card-footer">
-            <span>${t('proj_semester')}: ${t(project.key + '_sem')}</span>
+            ${semBlock}
             <div class="project-card-actions">
-              <button class="project-card-toggle" aria-expanded="false">
+              <button class="project-card-toggle" aria-expanded="false" type="button">
                 <span class="toggle-text">${t('proj_see_more')}</span>
               </button>
               <a href="${project.link}" class="project-card-link">${t('proj_see')}</a>
@@ -391,27 +437,30 @@ function renderCards() {
       </article>
     `;
   }).join('');
-
-  // Adiciona os event listeners nos novos botões
-  container.querySelectorAll('.project-card-toggle').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const card = btn.closest('.project-card');
-      const contribution = card.querySelector('.project-card-contribution');
-      const isExpanded = contribution.dataset.expanded === 'true';
-      
-      contribution.dataset.expanded = !isExpanded;
-      btn.setAttribute('aria-expanded', !isExpanded);
-      
-      if (!isExpanded) {
-        contribution.classList.add('expanded');
-        btn.querySelector('.toggle-text').textContent = t('proj_see_less');
-      } else {
-        contribution.classList.remove('expanded');
-        btn.querySelector('.toggle-text').textContent = t('proj_see_more');
-      }
-    });
-  });
 };
+
+
+// ===== DELEGAÇÃO DE EVENTOS (um único listener, nunca duplica) =====
+document.getElementById('cardsView').addEventListener('click', (e) => {
+  const btn = e.target.closest('.project-card-toggle');
+  if (!btn) return;
+
+  const card = btn.closest('.project-card');
+  const contribution = card.querySelector('.project-card-contribution');
+  const isExpanded = contribution.dataset.expanded === 'true';
+
+  contribution.dataset.expanded = String(!isExpanded);
+  btn.setAttribute('aria-expanded', String(!isExpanded));
+
+  if (!isExpanded) {
+    contribution.classList.add('expanded');
+    btn.querySelector('.toggle-text').textContent = t('proj_see_less');
+  } else {
+    contribution.classList.remove('expanded');
+    btn.querySelector('.toggle-text').textContent = t('proj_see_more');
+  }
+});
+// ===== FIM DELEGAÇÃO =====
 
 // ===== LANGUAGE DROPDOWN =====
 const langDropdown = document.getElementById('langDropdown');
